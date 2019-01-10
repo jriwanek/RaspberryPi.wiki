@@ -49,6 +49,9 @@ Batch number of the board (Not seen used in the wild)
 ### 36-43: Customer OTP
 Region of the OTP open to the end user
 
+### 64-65: User Programmed MAC
+Place to program a MAC address
+
 ### 66: OTP_BOOT_EXTRAS_ROW
 
 | Bits |                Name                 | Description | Details |
