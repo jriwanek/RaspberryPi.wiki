@@ -40,6 +40,9 @@ Serial Number of the Pi
 ### 29: ~Serial
 Serial Number of the Pi with all bits inverted
 
+### 30: Board Revision
+Revision information about the board
+
 ### 66: OTP_BOOT_EXTRAS_ROW
 
 | Bits |                Name                 | Description | Details |
