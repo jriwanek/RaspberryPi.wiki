@@ -18,7 +18,7 @@
 | 1    |                                     | sets the oscillator frequency to 19.2MHz | 
 | 2    |                                     | Gordon says the pi won’t boot with this set |
 | 3    |                                     | enables pull ups on the SDIO pins |
-| 19   |                                     | enabled GPIO bootmode | `program_gpio_bootmode=`
+| 19   |                                     | enabled GPIO bootmode | `program_gpio_bootmode=1` for Low bank, `program_gpio_bootmode=2` for High bank, High bank on anything other than a Compute Module is a bad idea.
 | 20   |                                     | sets the bank to check for GPIO bootmode | 0 = Low (22-26), 1 = High(39-43)? `program_gpio_bootmode=`
 | 21   |                                     | enabled booting from SD card |
 | 22   |                                     | sets the bank to boot from | 0 = Low (22-26), 1 = High(39-43)? `program_gpio_bootmode=`
