@@ -1,0 +1,19 @@
+|  ID  | Name                                                       | Paid |
+| ---: | :--------------------------------------------------------- | :--: |
+| AGIF | Animated GIF                                               |      |
+| FLAC | Free Lossless Audio Codec                                  |      |
+| H263 | H.263                                                      |      |
+| H264 | H.264 / MPEG-4 Part 10, Advanced Video Coding (MPEG-4 AVC) |      |
+| MJPA | Apple Motion JPEG A                                        |      |
+| MJPB | Apple Motion JPEG B                                        |      |
+| MJPG | MJPEG                                                      |      |
+| MPG2 | MPEG-2                                                     | Yes  |
+| MPG4 | MPEG-4                                                     |      |
+| MVC0 | Multiview Video Coding                                     |      |
+| PCM  | Pulse-code modulation                                      |      |
+| THRA | Ogg Theora                                                 |      |
+| VORB | Ogg Vorbis                                                 |      |
+| VP6  | On2 TrueMotion VP6                                         |      |
+| VP8  | Google VP8                                                 |      |
+| WMV9 | Windows Media Video 9 / SMPTE 421M / VC-1                  | Yes  |
+| WVC1 | Windows Media Video 9 Advanced Profile		            | Yes  |
