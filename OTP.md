@@ -46,6 +46,9 @@ Revision information about the board
 ### 31: Batch Number
 Batch number of the board (Not seen used in the wild)
 
+### 32: Overclock Protection
+Set bit 31 to prevent potentially dangerous overclocking which can set the warranty bit
+
 ### 36-43: Customer OTP
 Region of the OTP open to the end user
 
