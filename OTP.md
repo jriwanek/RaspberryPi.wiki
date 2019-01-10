@@ -34,6 +34,12 @@ Copy of 17
 ### 27: OTP_BOOT_SIGNING_PARITY_ROW
 No details yet known
 
+### 28: Serial
+Serial Number of the Pi
+
+### 29: ~Serial
+Serial Number of the Pi with all bits inverted
+
 ### 66: OTP_BOOT_EXTRAS_ROW
 
 | Bits |                Name                 | Description | Details |
