@@ -31,6 +31,9 @@
 ### 18: OTP_BOOT_ROM_ROW_REDUNDANT
 Copy of 17
 
+### 27: OTP_BOOT_SIGNING_PARITY_ROW
+No details yet known
+
 ### 66: OTP_BOOT_EXTRAS_ROW
 
 | Bits |                Name                 | Description | Details |
