@@ -32,7 +32,24 @@
 Copy of 17
 
 ### 27: OTP_BOOT_SIGNING_PARITY_ROW
-No details yet known
+|   Value    |    Models    |
+| :--------: | ------------ |
+| ???        | 1B 1.0       |
+| ???        | 1A 2.0       |
+| ???        | 1B 2.0       |
+| ???        | 1A+          |
+| 0x00005050 | 1B+ & 2B 1.1 |
+| ???        | CM1          |
+| ???        | Zero 1.2     |
+| 0x00000000 | Zero 1.3     |
+| ???        | Zero W       |
+| ???        | Zero WH      |
+| ???        | 2B 1.0       |
+| 0x00007373 | 2B 1.2       |
+| 0x00002727 | 3B & CM3     |
+| ???        | CM3L         |
+| ???        | 3A+          |
+| 0x00001f1f | 3B+          |
 
 ### 28: Serial
 Serial Number of the Pi
