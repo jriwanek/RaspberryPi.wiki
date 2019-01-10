@@ -1,7 +1,7 @@
 ### 16: OTP_CONTROL_ROW
 
-| Bits |                Name                 | Description |
-| ---: | :---------------------------------- | ----------- |
+| Bits |                Name                 | Description | Details |
+| ---: | :---------------------------------- | :---------- | :------ |
 | 0-7  | OTP_JTAG_DEBUG_KEY_PARITY_START_BIT |             |
 | 8-15 | OTP_VPU_CACHE_KEY_PARITY_START_BIT  |             |
 |  16  | OTP_JTAG_DISABLE_BIT                |             |
@@ -15,7 +15,7 @@
 ### 17: OTP_BOOT_ROM_ROW
 
 | Bits |                Name                 | Description | Details |
-| ---: | :---------------------------------- | ----------- | ------- |
+| ---: | :---------------------------------- | :---------- | :------ |
 | 0    |                                     | Gordon says the pi won’t boot with this set |
 | 1    |                                     | sets the oscillator frequency to 19.2MHz | 
 | 2    |                                     | Gordon says the pi won’t boot with this set |
@@ -61,7 +61,7 @@ Place to program a MAC address
 ### 66: OTP_BOOT_EXTRAS_ROW
 
 | Bits |                Name                 | Description | Details |
-| ---: | :---------------------------------- | ----------- | ------- |
+| ---: | :---------------------------------- | :---------- | :------ |
 | 0-6  | | gpio for ETH CLK output pin | 
 | 7    | | enable ETH_CLK output | 
 | 8-14 | | gpio for LAN_RUN output pin | 
