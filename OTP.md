@@ -46,6 +46,9 @@ Revision information about the board
 ### 31: Batch Number
 Batch number of the board (Not seen used in the wild)
 
+### 36-43: Customer OTP
+Region of the OTP open to the end user
+
 ### 66: OTP_BOOT_EXTRAS_ROW
 
 | Bits |                Name                 | Description | Details |
