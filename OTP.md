@@ -1,3 +1,5 @@
+Note: Where provided, region names are taken from the broadcom GPU code release and may not reflect current or even correct names for the Pi.
+
 ### 16: OTP_CONTROL_ROW
 | Bits |                Name                 | Description | Details |
 | ---: | :---------------------------------- | :---------- | :------ |
