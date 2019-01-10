@@ -98,7 +98,7 @@
 | 16-23 |                                     | Octet 2     |         |
 | 24-31 |                                     | Octet 3     |         |
 
-* Set 64 and 64 with `program_mac_address=\<11:22:33:44:55:66\>` (Change Accordingly)
+* Set 64 and 65 with `program_mac_address=\<11:22:33:44:55:66\>` (Change Accordingly)
 * Raspberry Pi Foundations OUI is `B8:27:EB`
 
 ### 66: OTP_BOOT_EXTRAS_ROW
