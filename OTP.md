@@ -20,10 +20,21 @@
 | 1    |                                     | sets the oscillator frequency to 19.2MHz | 
 | 2    |                                     | Gordon says the pi won’t boot with this set |
 | 3    |                                     | enables pull ups on the SDIO pins |
-| 19   |                                     | enabled GPIO bootmode | 0 = Low (22-26), 1 = High(39-43)? |
-| 20   |                                     | sets the bank to check for GPIO bootmode |
+| 19   |                                     | enabled GPIO bootmode |
+| 20   |                                     | sets the bank to check for GPIO bootmode | 0 = Low (22-26), 1 = High(39-43)? |
 | 21   |                                     | enabled booting from SD card |
 | 22   |                                     | sets the bank to boot from | 0 = Low (22-26), 1 = High(39-43)? |
 | 25   |                                     | Unknown, but set on CM3 | Set by program_emmc_boot=1? |
 | 28   |                                     | enables USB device booting |
 | 29   |                                     | enables USB host booting (Ethernet and Mass Storage) | Set by program_usb_boot_mode=1 |
+
+### 66: OTP_BOOT_ROM_ROW
+
+| Bits |                Name                 | Description | Details |
+| ---: | :---------------------------------- | ----------- | ------- |
+| 0-6  | | gpio for ETH CLK output pin | 
+| 7    | | enable ETH_CLK output | 
+| 8-14 | | gpio for LAN_RUN output pin | 
+| 15   | | enable LAN_RUN output | 
+| 24   | | Extend USB HUB timeout parameter | Set by program_usb_boot_timeout=1, 0 = 2 Seconds, 1 = 5 Seconds |
+| 25   | | ETH_CLK frequency | 0 = 25MHz, 1 = 24MHz |
