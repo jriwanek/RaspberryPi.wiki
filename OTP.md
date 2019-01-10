@@ -55,8 +55,19 @@ Region of the OTP open to the end user
 ### 44-45: License Keys
 Appears to be License keys for the NEC Varient of the CM3
 
-### 64-65: User Programmed MAC
-Place to program a MAC address
+### 64: User Programmed MAC (Rightmost)
+| Bits  |                Name                 | Description | Details |
+| ----: | :---------------------------------- | :---------- | :------ |
+| 0-7   |                                     | Octet 4     |         |
+| 8-15  |                                     | Octet 5     |         |
+
+### 65: User Programmed MAC (Leftmost)
+| Bits  |                Name                 | Description | Details |
+| ----: | :---------------------------------- | :---------- | :------ |
+| 0-7   |                                     | Octet 0     |         |
+| 8-15  |                                     | Octet 1     |         |
+| 16-23 |                                     | Octet 2     |         |
+| 24-31 |                                     | Octet 3     |         |
 
 ### 66: OTP_BOOT_EXTRAS_ROW
 
