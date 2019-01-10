@@ -31,8 +31,11 @@
 ### 18: OTP_BOOT_ROM_ROW_REDUNDANT
 Copy of 17
 
-### 19-23: OTP_BOOT_SIGNING_KEY
-always 0xffffffff, Details otherwise unknown
+### 19-22: OTP_BOOT_SIGNING_KEY
+Always 0xffffffff, Details otherwise unknown
+
+### 23-26: OTP_BOOT_SIGNING_KEY_REDUNDANT
+Always 0xffffffff, Details otherwise unknown
 
 ### 27: OTP_BOOT_SIGNING_PARITY_ROW
 |   Value    |    Models    |
