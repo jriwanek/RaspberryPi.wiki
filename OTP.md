@@ -52,6 +52,9 @@ Set bit 31 to prevent potentially dangerous overclocking which can set the warra
 ### 36-43: Customer OTP
 Region of the OTP open to the end user
 
+### 44-45: License Keys
+Appears to be License keys for the NEC Varient of the CM3
+
 ### 64-65: User Programmed MAC
 Place to program a MAC address
 
