@@ -11,3 +11,19 @@
 |  22  | OTP_DECRYPTION_ENABLE_FOR_DEBUG     |             |
 |  24  | OTP_ARM_DISABLE_BIT                 |             |
 |  25  | OTP_ARM_DISABLE_REDUNDANT_BIT       |             |
+
+### 17: OTP_BOOT_ROM_ROW
+
+| Bits |                Name                 | Description | Details |
+| ---: | :---------------------------------- | ----------- | ------- |
+| 0    |                                     | Gordon says the pi won’t boot with this set |
+| 1    |                                     | sets the oscillator frequency to 19.2MHz | 
+| 2    |                                     | Gordon says the pi won’t boot with this set |
+| 3    |                                     | enables pull ups on the SDIO pins |
+| 19   |                                     | enabled GPIO bootmode | 0 = Low (22-26), 1 = High(39-43)? |
+| 20   |                                     | sets the bank to check for GPIO bootmode |
+| 21   |                                     | enabled booting from SD card |
+| 22   |                                     | sets the bank to boot from | 0 = Low (22-26), 1 = High(39-43)? |
+| 25   |                                     | Unknown, but set on CM3 | Set by program_emmc_boot=1? |
+| 28   |                                     | enables USB device booting |
+| 29   |                                     | enables USB host booting (Ethernet and Mass Storage) | Set by program_usb_boot_mode=1 |
