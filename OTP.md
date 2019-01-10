@@ -2,8 +2,8 @@
 
 | Bits |                Name                 | Description | Details |
 | ---: | :---------------------------------- | :---------- | :------ |
-| 0-7  | OTP_JTAG_DEBUG_KEY_PARITY_START_BIT |             |
-| 8-15 | OTP_VPU_CACHE_KEY_PARITY_START_BIT  |             |
+| 0-7  | OTP_JTAG_DEBUG_KEY_PARITY_START_BIT |             | Normally one of 0x00, 0x24 or 0x6c
+| 8-15 | OTP_VPU_CACHE_KEY_PARITY_START_BIT  |             | Usually 0x28
 |  16  | OTP_JTAG_DISABLE_BIT                |             |
 |  17  | OTP_JTAG_DISABLE_REDUNDANT_BIT      |             |
 |  18  | OTP_MACROVISION_START_BIT           |             |
