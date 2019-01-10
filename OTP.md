@@ -28,7 +28,7 @@
 | 28   |                                     | enables USB device booting |
 | 29   |                                     | enables USB host booting (Ethernet and Mass Storage) | Set by program_usb_boot_mode=1 |
 
-### 66: OTP_BOOT_ROM_ROW
+### 66: OTP_BOOT_EXTRAS_ROW
 
 | Bits |                Name                 | Description | Details |
 | ---: | :---------------------------------- | ----------- | ------- |
