@@ -16,9 +16,9 @@ Note: Where provided, region names are taken from the broadcom GPU code release 
 ### 17: OTP_BOOT_ROM_ROW
 | Bits |                Name                 | Description | Details |
 | ---: | :---------------------------------- | :---------- | :------ |
-| 0    |                                     | Gordon says the pi won’t boot with this set |
+| 0    |                                     |             | Gordon says the pi won’t boot with this set |
 | 1    |                                     | sets the oscillator frequency to 19.2MHz | 
-| 2    |                                     | Gordon says the pi won’t boot with this set |
+| 2    |                                     |             | Gordon says the pi won’t boot with this set |
 | 3    |                                     | enables pull ups on the SDIO pins |
 | 19   |                                     | enabled GPIO bootmode | `program_gpio_bootmode=1` for Low bank, `program_gpio_bootmode=2` for High bank, High bank on anything other than a Compute Module is a bad idea.
 | 20   |                                     | sets the bank to check for GPIO bootmode | 0 = Low (22-26), 1 = High(39-43)? `program_gpio_bootmode=`
@@ -65,11 +65,11 @@ Note: Where provided, region names are taken from the broadcom GPU code release 
 
 ### 30: Board Revision
 * Revision information about the board
-* Set with `program_board_rev=\<Number\>`
+* Set with `program_board_rev=<Number>`
 
 ### 31: Batch Number
 * Batch number of the board (Not seen used in the wild)
-* Set with `program_batch_num=\<Number\>`
+* Set with `program_batch_num=<Number>`
 
 ### 32: Overclock Protection
 * Set bit 31 to prevent potentially dangerous overclocking which can set the warranty bit
@@ -79,7 +79,7 @@ Note: Where provided, region names are taken from the broadcom GPU code release 
 * Region of the OTP open to the end user
 
 ### 44-45: License Keys
-* Appears to be License keys for the NEC Varient of the CM3
+* Appears to be License keys for the NEC Variant of the CM3
 
 ### 64: User Programmed MAC (Rightmost)
 | Bits  |                Name                 | Description | Details |
@@ -95,7 +95,7 @@ Note: Where provided, region names are taken from the broadcom GPU code release 
 | 16-23 |                                     | Octet 2     |         |
 | 24-31 |                                     | Octet 3     |         |
 
-* Set 64 and 65 with `program_mac_address=\<11:22:33:44:55:66\>` (Change Accordingly)
+* Set 64 and 65 with `program_mac_address=<11:22:33:44:55:66>` (Change Accordingly)
 * Raspberry Pi Foundations OUI is `B8:27:EB`
 
 ### 66: OTP_BOOT_EXTRAS_ROW
