@@ -44,9 +44,8 @@ Note: Where provided, region names are taken from the broadcom GPU code release 
 ### 27: OTP_BOOT_SIGNING_PARITY_ROW
 |   Value    |    Models    |
 | :--------: | ------------ |
-| 0x0000c2c2 | 1B 1.0, 1A 2.0 1B 2.0, A+ 1.1 |
+| 0x0000c2c2 | 1B 1.0, 1A 2.0 1B 2.0, A+ 1.1, 1B+ 1.2, CM1 |
 | 0x00005050 | 1B+ 1.2, 2B 1.1 & Zero W |
-| ???        | CM1          |
 | ???        | Zero 1.2     |
 | 0x00000000 | Zero 1.3     |
 | ???        | Zero WH      |
