@@ -23,7 +23,7 @@ Note: Where provided, region names are taken from the broadcom GPU code release 
 | 19   |                                     | enabled GPIO bootmode | `program_gpio_bootmode=1` for Low bank, `program_gpio_bootmode=2` for High bank, High bank on anything other than a Compute Module is a bad idea.
 | 20   |                                     | sets the bank to check for GPIO bootmode | 0 = Low (22-26), 1 = High(39-43)? `program_gpio_bootmode=`
 | 21   |                                     | enabled booting from SD card |
-| 22   |                                     | sets the bank to boot from | 0 = Low (22-26), 1 = High(39-43)? `program_gpio_bootmode=`
+| 22   |                                     | sets the bank to boot from (SD Card) | 0 = 47-53, 1 = 22-27
 | 25   |                                     | Unknown, but set on CM3 | Set by `program_emmc_boot=1`? |
 | 28   |                                     | enables USB device booting |
 | 29   |                                     | enables USB host booting (Ethernet and Mass Storage) | Set by `program_usb_boot_mode=1` |
