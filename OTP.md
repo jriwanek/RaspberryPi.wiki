@@ -42,18 +42,17 @@ Note: Where provided, region names are taken from the broadcom GPU code release 
 * Always displayed as `0xffffffff`by `vcgencmd otp_dump`, will give other values if prodded on bare metal access ,Details otherwise unknown
 
 ### 27: OTP_BOOT_SIGNING_PARITY_ROW
-|   Value    |    Models    |
-| :--------: | ------------ |
+|   Value    |    Models                |
+| :--------: | ------------------------ |
 | 0x0000c2c2 | 1B 1.0, 1A 2.0 1B 2.0, A+ 1.1, 1B+ 1.2, CM1 |
-| 0x00005050 | 1B+ 1.2, 2B 1.1 & Zero W |
-| ???        | Zero 1.2     |
-| 0x00000000 | Zero 1.3     |
-| ???        | Zero WH      |
-| ???        | 2B 1.0       |
-| 0x00007373 | 2B 1.2       |
-| 0x00002727 | 3B & CM3     |
-| ???        | CM3L         |
-| 0x00001f1f | 3A+ & 3B+    |
+| 0x00005050 | 1B+ 1.2, 2B 1.1, Zero W, Zero WH            |
+| ???        | Zero 1.2                 |
+| 0x00000000 | Zero 1.3                 |
+| ???        | 2B 1.0                   |
+| 0x00007373 | 2B 1.2                   |
+| 0x00002727 | 3B, CM3, CM3L            |
+| ???        | CM3L                     |
+| 0x00001f1f | 3A+ & 3B+                |
 
 ### 28: Serial
 * Serial Number of the Pi
