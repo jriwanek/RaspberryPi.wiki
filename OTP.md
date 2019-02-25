@@ -8,10 +8,16 @@ Note: Where provided, region names are taken from the broadcom GPU code release 
 |  16  | OTP_JTAG_DISABLE_BIT                |             |
 |  17  | OTP_JTAG_DISABLE_REDUNDANT_BIT      |             |
 |  18  | OTP_MACROVISION_START_BIT           |             |
+|  19  | Unknown, (Always set)               |             | Possibly continuation of 18?
 |  20  | OTP_MACROVISION_REDUNDANT_START_BIT |             |
+|  21  | Unknown, (Always set)               |             | Possibly continuation of 20?
 |  22  | OTP_DECRYPTION_ENABLE_FOR_DEBUG     |             |
 |  24  | OTP_ARM_DISABLE_BIT                 |             |
 |  25  | OTP_ARM_DISABLE_REDUNDANT_BIT       |             |
+|  26  | Unknown                             |             | Set on 24xxxxxx and 6Cxxxxxxxx 
+|  27  | Unknown                             |             | Set on 6Cxxxxxxxx
+|  29  | Unknown                             |             | Set on 24xxxxxx and 6Cxxxxxxxx
+|  30  | Unknown                             |             | Set on 6Cxxxxxxxx
 
 ### 17: OTP_BOOT_ROM_ROW
 | Bits |                Name                 | Description | Details |
