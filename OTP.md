@@ -3,14 +3,14 @@ Note: Where provided, region names are taken from the broadcom GPU code release 
 ### 16: OTP_CONTROL_ROW
 | Bits |                Name                 | Description | Details |
 | ---: | :---------------------------------- | :---------- | :------ |
-| 0-7  | OTP_JTAG_DEBUG_KEY_PARITY_START_BIT |             | Normally one of `0x00`, `0x24` or `0x6c`
-| 8-15 | OTP_VPU_CACHE_KEY_PARITY_START_BIT  |             | Usually `0x28`
+| 0-7  | OTP_JTAG_DEBUG_KEY_PARITY_START_BIT |             |
+| 8-15 | OTP_VPU_CACHE_KEY_PARITY_START_BIT  |             |
 |  16  | OTP_JTAG_DISABLE_BIT                |             |
 |  17  | OTP_JTAG_DISABLE_REDUNDANT_BIT      |             |
 |  18  | OTP_MACROVISION_START_BIT           |             |
-|  19  | Unknown, (Always set)               |             | Possibly continuation of 18?
+|  19  | Unknown                             |             | Always set, Possibly continuation of 18?
 |  20  | OTP_MACROVISION_REDUNDANT_START_BIT |             |
-|  21  | Unknown, (Always set)               |             | Possibly continuation of 20?
+|  21  | Unknown                             |             | Always set, Possibly continuation of 20?
 |  22  | OTP_DECRYPTION_ENABLE_FOR_DEBUG     |             |
 |  24  | OTP_ARM_DISABLE_BIT                 |             |
 |  25  | OTP_ARM_DISABLE_REDUNDANT_BIT       |             |
