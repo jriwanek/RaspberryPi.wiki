@@ -61,7 +61,7 @@ Note: Where provided, region names are taken from the broadcom GPU code release 
 | ???        | 2B 1.0                   |
 | 0x00007373 | 2B 1.2                   |
 | 0x00002727 | 3B, CM3, CM3L            |
-| ???        | CM3L                     |
+| ???        | CM3+                     |
 | 0x00001f1f | 3A+ & 3B+                |
 
 ### 28: Serial
