@@ -46,10 +46,12 @@ Note: Where provided, region names are taken from the broadcom GPU code release 
 * Copy of 17
 
 ### 19-22: OTP_BOOT_SIGNING_KEY
-* Always displayed as `0xffffffff`by `vcgencmd otp_dump`, will give other values if prodded on bare metal access ,Details otherwise unknown
+* Always displayed as `0xffffffff`by `vcgencmd otp_dump`, will give other values if prodded on bare metal access
+* Values so far have been shared between models based on contents of 27.
+* Details otherwise unknown
 
 ### 23-26: OTP_BOOT_SIGNING_KEY_REDUNDANT
-* Always displayed as `0xffffffff`by `vcgencmd otp_dump`, will give other values if prodded on bare metal access ,Details otherwise unknown
+* Copy of 19-22
 
 ### 27: OTP_BOOT_SIGNING_PARITY_ROW
 |   Value    |    Models                |
