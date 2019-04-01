@@ -88,8 +88,9 @@ Note: Where provided, region names are taken from the broadcom GPU code release 
 ### 36-43: Customer OTP
 * Region of the OTP open to the end user
 
-### 44-45: License Keys
-* Appears to be License keys for the NEC Variant of the CM3
+### 45-46: License Keys
+* 45: MPEG2
+* 46: VC-1 (Unconfirmed, but used on NEC CM3)
 
 ### 64: User Programmed MAC (Rightmost)
 | Bits  |                Name                 | Description | Details |
