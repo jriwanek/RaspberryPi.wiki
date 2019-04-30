@@ -22,7 +22,7 @@ Note: Where provided, region names are taken from the broadcom GPU code release 
 ### 17: OTP_BOOT_ROM_ROW
 | Bits |                Name                 | Description | Details |
 | ---: | :---------------------------------- | :---------- | :------ |
-| 0    |                                     |             | Gordon says the pi won’t boot with this set |
+| 0    |                                     | Possibly mandatory boot signature check | Gordon says the pi won’t boot with this set |
 | 1    |                                     | sets the oscillator frequency to 19.2MHz | 
 | 2    |                                     |             | Gordon says the pi won’t boot with this set |
 | 3    |                                     | enables pull ups on the SDIO pins |
