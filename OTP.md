@@ -22,21 +22,24 @@ Note: Where provided, region names are taken from the broadcom GPU code release 
 ### 17: OTP_BOOT_ROM_ROW
 | Bits |                Name                 | Description | Details |
 | ---: | :---------------------------------- | :---------- | :------ |
-| 0    |                                     | Possibly mandatory boot signature check | Gordon says the pi won’t boot with this set |
-| 1    |                                     | sets the oscillator frequency to 19.2MHz | 
-| 2    |                                     |             | Gordon says the pi won’t boot with this set |
-| 3    |                                     | enables pull ups on the SDIO pins |
-| 5    |                                     |             | Unknown |
-| 19   |                                     | enabled GPIO bootmode | `program_gpio_bootmode=1` for Low bank, `program_gpio_bootmode=2` for High bank, High bank on anything other than a Compute Module is a bad idea.
-| 20   |                                     | sets the bank to check for GPIO bootmode | 0 = Low (22-26), 1 = High(39-43)? `program_gpio_bootmode=`
-| 21   |                                     | enabled booting from SD card |
-| 22   |                                     | sets the bank to boot from (SD Card) | 0 = 47-53, 1 = 22-27
-| 23   |                                     |             | Unknown |
-| 25   |                                     | Unknown, but set on CM3 | Set by `program_emmc_boot=1`? |
-| 27   |                                     |             | Most likely I2C or SPI Slave Boot |
-| 28   |                                     | enables USB device booting |
-| 29   |                                     | enables USB host booting (Ethernet and Mass Storage) | Set by `program_usb_boot_mode=1` |
-| 30   |                                     |             | Unknown |
+| 0     |                                     | Possibly mandatory boot signature check | Gordon says the pi won’t boot with this set |
+| 1     |                                     | sets the oscillator frequency to 19.2MHz | 
+| 2     |                                     |             | Gordon says the pi won’t boot with this set |
+| 3     |                                     | enables pull ups on the SDIO pins |
+| 5     |                                     |             | Possibly NAND (SMI) boot |
+| 6     |                                     |             | Possibly exFAT boot |
+| 8     |                                     |             | Possibly SMI data bus width (0: 8-bit, 1: 16-bit) |
+| 9-10  |                                     |             | Possibly SMI bus timings for SETUP, HOLD and PACE (0: 1 cycle, 1: 2 cycles, 2: 3 cycles, 3: 10 cycles); the STROBE is always twice as much, except it never takes more than 10 cycles |
+| 19    |                                     | enabled GPIO bootmode | `program_gpio_bootmode=1` for Low bank, `program_gpio_bootmode=2` for High bank, High bank on anything other than a Compute Module is a bad idea.
+| 20    |                                     | sets the bank to check for GPIO bootmode | 0 = Low (22-26), 1 = High(39-43)? `program_gpio_bootmode=`
+| 21    |                                     | enabled booting from SD card |
+| 22    |                                     | sets the bank to boot from (SD Card) | 0 = 47-53, 1 = 22-27
+| 23    |                                     |             | Unknown |
+| 25    |                                     | Unknown, but set on CM3 | Set by `program_emmc_boot=1`? |
+| 27    |                                     |             | BSC slave boot on GPIO18-19 |
+| 28    |                                     | enables USB device booting |
+| 29    |                                     | enables USB host booting (Ethernet and Mass Storage) | Set by `program_usb_boot_mode=1` |
+| 30-31 |                                     |             | SPI boot (00: disabled, 01: enabled on GPIO7-11, other values probably select different GPIOs for SPI, but those are unusable) |
 
 * Several other bits are for unusable bootcode functionality
 * SPI Boot not yet implemented
