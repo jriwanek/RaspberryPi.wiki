@@ -82,11 +82,11 @@ Note: Where provided, region names are taken from the broadcom GPU code release 
 ### 30: Board Revision
 | Bits  |                Name                 | Description | Details |
 | ----: | :---------------------------------- | :---------- | :------ |
-| 0     |                                     | Overvoltage | 0: Allowed, 1: Disallowed |
-| 1     |                                     | OTP Program | 0: Allowed, 1: Disallowed |
-| 2     |                                     | OTP Read    | 0: Allowed, 1: Disallowed |
-| 6     |                                     | Warranty    | 0: Intact, 1: Void |
-| 8     |                                     | New Flag    | 0: Old-style Revision, 1: New-style Revision |
+| 31    |                                     | Overvoltage | 0: Allowed, 1: Disallowed |
+| 30    |                                     | OTP Program | 0: Allowed, 1: Disallowed |
+| 29    |                                     | OTP Read    | 0: Allowed, 1: Disallowed |
+| 25    |                                     | Warranty    | 0: Intact, 1: Void |
+| 23    |                                     | New Flag    | 0: Old-style Revision, 1: New-style Revision |
 * Revision information about the board
 * Set with `program_board_rev=<Number>`
 
