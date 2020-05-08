@@ -1,23 +1,21 @@
 Note: Where provided, region names are taken from the broadcom GPU code release and may not reflect current or even correct names for the Pi.
 
 ### 16: OTP_CONTROL_ROW
-| Bits |                Name                 | Description | Details |
-| ---: | :---------------------------------- | :---------- | :------ |
-| 0-7  | OTP_JTAG_DEBUG_KEY_PARITY_START_BIT |             |
-| 8-15 | OTP_VPU_CACHE_KEY_PARITY_START_BIT  |             |
-|  16  | OTP_JTAG_DISABLE_BIT                |             |
-|  17  | OTP_JTAG_DISABLE_REDUNDANT_BIT      |             |
-|  18  | OTP_MACROVISION_START_BIT           |             |
-|  19  | Unknown                             |             | Always set, Possibly continuation of 18?
-|  20  | OTP_MACROVISION_REDUNDANT_START_BIT |             |
-|  21  | Unknown                             |             | Always set, Possibly continuation of 20?
-|  22  | OTP_DECRYPTION_ENABLE_FOR_DEBUG     |             |
-|  24  | OTP_ARM_DISABLE_BIT                 |             |
-|  25  | OTP_ARM_DISABLE_REDUNDANT_BIT       |             |
-|  26  | Unknown                             |             | Set on 24xxxxxx and 6Cxxxxxxxx 
-|  27  | Unknown                             |             | Set on 6Cxxxxxxxx
-|  29  | Unknown                             |             | Set on 24xxxxxx and 6Cxxxxxxxx
-|  30  | Unknown                             |             | Set on 6Cxxxxxxxx
+| Bits  |                Name                 | Description | Details |
+| ----: | :---------------------------------- | :---------- | :------ |
+| 24-31 | OTP_JTAG_DEBUG_KEY_PARITY_START_BIT |             | Seen: 0x24, 0x64, 0x6c
+| 16-23 | OTP_VPU_CACHE_KEY_PARITY_START_BIT  |             | Seen: 0x28
+|  15   | OTP_JTAG_DISABLE_BIT                |             |
+|  14   | OTP_JTAG_DISABLE_REDUNDANT_BIT      |             |
+|  13   | OTP_MACROVISION_START_BIT           |             |
+|  12   | Unknown                             |             | Possibly continuation of 13?
+|  11   | OTP_MACROVISION_REDUNDANT_START_BIT |             |
+|  10   | Unknown                             |             | Possibly continuation of 11?
+|   9   | OTP_DECRYPTION_ENABLE_FOR_DEBUG     |             |
+|   8   | Unknown                             |             |
+|   7   | OTP_ARM_DISABLE_BIT                 |             |
+|   6   | OTP_ARM_DISABLE_REDUNDANT_BIT       |             |
+|  5-0  | Unknown/Unused                      |             |
 
 ### 17: OTP_BOOT_ROM_ROW
 | Bits  |                Name                 | Description | Details |
