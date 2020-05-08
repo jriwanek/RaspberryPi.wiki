@@ -108,16 +108,16 @@ Note: Where provided, region names are taken from the broadcom GPU code release 
 ### 64: User Programmed MAC (Rightmost)
 | Bits  |                Name                 | Description | Details |
 | ----: | :---------------------------------- | :---------- | :------ |
-| 0-7   |                                     | Octet 4     |         |
-| 8-15  |                                     | Octet 5     |         |
+| 24-31 |                                     | Octet 4     |         |
+| 16-23 |                                     | Octet 5     |         |
 
 ### 65: User Programmed MAC (Leftmost)
 | Bits  |                Name                 | Description | Details |
 | ----: | :---------------------------------- | :---------- | :------ |
-| 0-7   |                                     | Octet 0     |         |
-| 8-15  |                                     | Octet 1     |         |
-| 16-23 |                                     | Octet 2     |         |
-| 24-31 |                                     | Octet 3     |         |
+| 24-31 |                                     | Octet 0     |         |
+| 16-23 |                                     | Octet 1     |         |
+| 8-15  |                                     | Octet 2     |         |
+| 0-7   |                                     | Octet 3     |         |
 
 * Set 64 and 65 with `program_mac_address=<11:22:33:44:55:66>` (Change Accordingly)
 * Raspberry Pi Foundations OUI is `B8:27:EB`
