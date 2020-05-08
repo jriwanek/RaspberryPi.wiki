@@ -20,8 +20,8 @@ Note: Where provided, region names are taken from the broadcom GPU code release 
 |  30  | Unknown                             |             | Set on 6Cxxxxxxxx
 
 ### 17: OTP_BOOT_ROM_ROW
-| Bits |                Name                 | Description | Details |
-| ---: | :---------------------------------- | :---------- | :------ |
+| Bits  |                Name                 | Description | Details |
+| ----: | :---------------------------------- | :---------- | :------ |
 | 0     |                                     | Possibly mandatory boot signature check | Gordon says the pi won’t boot with this set |
 | 1     |                                     | sets the oscillator frequency to 19.2MHz | 
 | 2     |                                     |             | Gordon says the pi won’t boot with this set |
@@ -80,6 +80,13 @@ Note: Where provided, region names are taken from the broadcom GPU code release 
 * Serial Number of the Pi with all bits inverted
 
 ### 30: Board Revision
+| Bits  |                Name                 | Description | Details |
+| ----: | :---------------------------------- | :---------- | :------ |
+| 0     |                                     | Overvoltage | 0: Allowed, 1: Disallowed |
+| 1     |                                     | OTP Program | 0: Allowed, 1: Disallowed |
+| 2     |                                     | OTP Read    | 0: Allowed, 1: Disallowed |
+| 6     |                                     | Warranty    | 0: Intact, 1: Void |
+| 8     |                                     | New Flag    | 0: Old-style Revision, 1: New-style Revision |
 * Revision information about the board
 * Set with `program_board_rev=<Number>`
 
