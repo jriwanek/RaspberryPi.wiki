@@ -26,7 +26,9 @@ Note: Where provided, region names are taken from the broadcom GPU code release 
 | 1     |                                     | sets the oscillator frequency to 19.2MHz | 
 | 2     |                                     |             | Gordon says the pi won’t boot with this set |
 | 3     |                                     | enables pull ups on the SDIO pins |
-| 5     |                                     |             | Possibly NAND (SMI) boot |
+| 4     |                                     |             | Set on Pi4 |
+| 5     |                                     |             | Set on Pi4, Possibly NAND (SMI) boot |
+| 7     |                                     |             | Set on Pi4 |
 | 6     |                                     |             | Possibly exFAT boot |
 | 8     |                                     |             | Possibly SMI data bus width (0: 8-bit, 1: 16-bit) |
 | 9-10  |                                     |             | Possibly SMI bus timings for SETUP, HOLD and PACE (0: 1 cycle, 1: 2 cycles, 2: 3 cycles, 3: 10 cycles); the STROBE is always twice as much, except it never takes more than 10 cycles |
