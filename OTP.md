@@ -96,12 +96,22 @@ Note: Where provided, region names are taken from the broadcom GPU code release 
 * Set bit 31 to prevent potentially dangerous overclocking which can set the warranty bit
 * Set with `never_over_voltage=1`
 
+### 33: Board Revision Extended
+| Bits  |                Name                 | Description | Details |
+| ----: | :---------------------------------- | :---------- | :------ |
+| 31    |                                     | Compute Module has an EMMC module fitted | 0: No, 1: Yes |
+| 30    |                                     | Compute Module has a WiFi module fitted | 0: No, 1: Yes |
+| 0-7   |                                     | The default keyboard country code used by piwiz | CM400 Only |
+
 ### 36-43: Customer OTP
 * Region of the OTP open to the end user
 
 ### 45-46: License Keys
 * 45: MPEG2
 * 46: WVC-1
+
+### 47-55: Signed Boot
+* Reserved for signed-boot on Compute Module 4
 
 ### 64: User Programmed MAC (Rightmost)
 | Bits  |                Name                 | Description | Details |
